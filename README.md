@@ -63,14 +63,6 @@
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
-<div align="">
-  <a href="https://commit-history.com/aksingh-08">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://commit-history.com/embed/aksingh-08?theme=dark" />
-      <img alt="aksingh-08's commit history" src="https://commit-history.com/embed/aksingh-08" />
-    </picture>
-  </a>
-</div>
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
 
