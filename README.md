@@ -7,7 +7,7 @@
 ### Digital Nexus
 * [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ashish-kumar-singh-440146227/)
 * [![Gmail](https://img.shields.io/badge/Gmail--informational?style=social&logo=gmail)](https://www.ashishk.singh1008@gmail.com)
-* [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/a.k.singh08/)
+* [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/heyaks__/)
 * [![Twitter](https://img.shields.io/badge/Twitter-%231DA1F2.svg?logo=Twitter&logoColor=white)](https://x.com/a_k_singh8) 
 
 ### 💻 Craftsmanship Arsenal:
