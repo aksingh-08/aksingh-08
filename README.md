@@ -1,16 +1,62 @@
-### ~~This side~~ **ASHISH KUMAR SINGH**
-<code>I believe in crafting elegant solutions that make a difference, whether I'm building web applications, exploring AI, or embarking on my path to conquer the goals as a <code> **Insight Explorer** </code>.</code>
+# **Ashish Kumar Singh**                                                                            
+<!-- <code>I believe in crafting elegant solutions that make a difference, whether I'm building web applications, exploring AI, or embarking on my path to conquer the goals as a <code> **Insight Explorer** </code>.</code> -->
+<code> **Data Engineer** </code> - building with SQL, Python, and BI tools, and applying that same engineering discipline to RAG/LLM systems (retrieval evaluation, observability, pipelines).
 
-### 📄 Resume:
-[![Resume](https://img.shields.io/badge/Resume-%2312100E.svg?logo=adobe-acrobat-reader&logoColor=white)](https://1drv.ms/b/c/3ba2fe7a72a37ee3/EQU6WzbD5e1ChCyfyyqSayEBfQ1glqyNDHXmzivmTgq2FA?e=yKcrK9)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ashish-kumar-singh-440146227/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ashishk.singh1008@gmail.com)
+[![Resume](https://img.shields.io/badge/Resume-PDF-informational?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](./Ashish_Kumar_Singh_Resume.pdf)
 
-### Digital Nexus
-* [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ashish-kumar-singh-440146227/)
-* [![Gmail](https://img.shields.io/badge/Gmail--informational?style=social&logo=gmail)](https://www.ashishk.singh1008@gmail.com)
-* [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/heyaks__/)
-* [![Twitter](https://img.shields.io/badge/Twitter-%231DA1F2.svg?logo=Twitter&logoColor=white)](https://x.com/a_k_singh8) 
+---
 
-### 💻 Craftsmanship Arsenal:
+## About
+
+I work with data end to end - pulling and modeling it is SQL, analyzing it in Python, and turning it into dashboards in Power BI. Recently I've been applying that same approach to RAG and LLM systems: not just calling an API, but measuring retrieval quality, tracking latency and token cost, and building the pipelines that make an LLM application observable and reliable.
+
+## Featured Projects
+ 
+### 🔍 DataTalksClub Books Assistant
+RAG application over a 1,979-document corpus, with retrieval strategies benchmarked head-to-head
+against 1,881 ground-truth questions.
+- Compared Text Search, TF-IDF, and Semantic Search (Sentence Transformer embeddings) — Text Search led at **99.95% Hit@5 / 99.73% MRR**
+- Modular pipeline: ingestion → retrieval → prompt construction → LLM generation → evaluation → monitoring
+- Llama 3.3 70B via Groq, with a Streamlit dashboard tracking token usage, latency, and user feedback
+- Fully containerized with Docker for reproducible deployment
+
+**Stack:** Python · RAG · Groq · Sentence Transformers · dlt · DuckDB · Docker · Streamlit 
+[[Link](https://github.com/aksingh-08/DataTalksClub_Books_Assistant)]
+ 
+### 📊 End-to-End RAG & LLM Observability Platform
+Instrumented a RAG pipeline with distributed tracing to answer a question most RAG demos never ask:
+*where does the time and cost actually go?*
+- OpenTelemetry spans across `rag`, `search`, and `llm` stages — found LLM inference dominates latency (~12.9s vs ~4.5ms for search)
+- Retrieval evaluated with Hit Rate/MRR; answer quality scored via cosine similarity and LLM-as-a-Judge
+- Built a SQLite span exporter and a dlt → DuckDB pipeline to query trace data with SQL
+- Added Pydantic AI + Logfire for agent-level observability (per-execution span tracking)
+
+**Stack:** Python · OpenAI/GitHub Models · PostgreSQL · Grafana · OpenTelemetry · Logfire · dlt · DuckDB
+[[Link](https://github.com/aksingh-08/llm_zoomCAMP_2026)]
+ 
+> More projects in my [pinned repositories](https://github.com/aksingh-08?tab=repositories).
+
+## Skills
+ 
+- **Languages & Querying:** Python · SQL
+- **Data Engineering:** dlt · DuckDB · PostgreSQL · SQLite · Docker
+- **BI & Visualization:** Power BI · Microsoft Fabric · Streamlit · Grafana
+- **AI / LLM:** RAG · Vector Search · LLM Evaluation · OpenTelemetry · Logfire · Pydantic AI
+- **Tools:** Git · GitHub · Jupyter · NumPy · Pandas
+ 
+## Certifications
+ 
+- [Microsoft Certified: Fabric Analytics Engineer Associate](https://learn.microsoft.com/api/credentials/share/en-us/18936860/5E9AD34D578BDD10?sharingId=2A4262C729404996)
+- [Microsoft Certified: Power BI Data Analyst Associate](https://learn.microsoft.com/api/credentials/share/en-us/18936860/5E9AD34D578BDD10?sharingId=2A4262C729404996)
+
+## Education
+ 
+- **Master of Computer Applications** — ITS Mohan Nagar, Ghaziabad Affiliated to Dr. A.P.J. Abdul Kalam Technical University, Lucknow | 2025 - 27
+- **Bachelor of Computer Applications** — DIT University, Dehradun | 2021 - 2024
+
+<!--### 💻 Craftsmanship Arsenal:
 <!-- ![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white) 
 ![iOS](https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=ios&logoColor=white) 
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white) 
@@ -79,14 +125,14 @@
 [![Unsplash](https://img.shields.io/badge/Unsplash-000000?logo=Unsplash&logoColor=white)](#) -->
 
 
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) 
+<!--![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) 
 ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) 
 ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) 
 ![Jupyter Notebook](https://img.shields.io/badge/jupyter-%23FA0F00.svg?style=for-the-badge&logo=jupyter&logoColor=white) 
 
 <!-- ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) -->
 
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) 
+<!--![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) 
 ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) 
 ![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white) 
 ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) 
@@ -105,7 +151,7 @@
 ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) 
 ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) -->
 
-![ChatGPT](https://img.shields.io/badge/chatGPT-74aa9c?style=for-the-badge&logo=openai&logoColor=white) 
+<!--![ChatGPT](https://img.shields.io/badge/chatGPT-74aa9c?style=for-the-badge&logo=openai&logoColor=white) 
 [![Claude](https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff)](#) 
 
 ### Microsoft Certification
