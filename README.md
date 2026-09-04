@@ -1,6 +1,5 @@
 # **Ashish Kumar Singh**                                                                            
 <!-- <code>I believe in crafting elegant solutions that make a difference, whether I'm building web applications, exploring AI, or embarking on my path to conquer the goals as a <code> **Insight Explorer** </code>.</code> -->
-<code> **Data Engineer** </code> - building with SQL, Python, and BI tools, and applying that same engineering discipline to RAG/LLM systems (retrieval evaluation, observability, pipelines).
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ashish-kumar-singh-440146227/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ashishk.singh1008@gmail.com)
@@ -53,7 +52,7 @@ Instrumented a RAG pipeline with distributed tracing to answer a question most R
 
 ## Education
  
-- **Master of Computer Applications** — ITS Mohan Nagar, Ghaziabad Affiliated to Dr. A.P.J. Abdul Kalam Technical University, Lucknow | 2025 - 27
+- **Master of Computer Applications** — ITS Mohan Nagar, Ghaziabad Affiliated to Dr. A.P.J. Abdul Kalam Technical University, Lucknow | 2025 - 2027
 - **Bachelor of Computer Applications** — DIT University, Dehradun | 2021 - 2024
 
 <!--### 💻 Craftsmanship Arsenal:
