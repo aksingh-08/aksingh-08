@@ -46,7 +46,8 @@ Instrumented a RAG pipeline with distributed tracing to answer a question most R
 - **Tools:** Git · GitHub · Jupyter · NumPy · Pandas
  
 ## Certifications
- 
+
+- [Microsoft Certified: Fabric Data Engineer Associate](https://learn.microsoft.com/api/credentials/share/en-us/18936860/5E183EF53B477C67?sharingId=2A4262C729404996)
 - [Microsoft Certified: Fabric Analytics Engineer Associate](https://learn.microsoft.com/api/credentials/share/en-us/18936860/5E9AD34D578BDD10?sharingId=2A4262C729404996)
 - [Microsoft Certified: Power BI Data Analyst Associate](https://learn.microsoft.com/api/credentials/share/en-us/18936860/AE1EBC2D679DDFD7?sharingId=2A4262C729404996)
 
